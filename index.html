@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="verify.js" defer></script>
+    <title>Document</title>
+</head>
+<body>
+
+    <div class="login-container">
+    <form novalidate id="signup_form" method="post" action="" autocomplete="off">
+       
+    <h1>Sign up</h1>
+        <div class="input-group">
+        <label>Nom</label>
+        <input type="text" name="first_name" class="input-control" placeholder="Ton nom" required>
+            </div>
+
+        <div class="input-group">
+        <label>Prénom</label>
+        <input type="text" name="last_name" class="input-control" placeholder="Ton prénom" required>
+        </div>
+
+        <div class="input-group">
+        <label>Email</label>
+        <input type="email" name="email" id="email" class="input-control" placeholder="exemple@gmail.com">
+        <small id="errorEmail" class="errorEmail" style="color: red;display: none;" ></small>
+        </div>
+
+        <div class="input-group">
+        <label >Mot de passe</label>
+        <input type="password" id="password" class="input-control" placeholder="hello777">
+        <small id="errorMdp" class="errorMdp" style="color: red;"></small>
+        </div>
+
+        <div class="input-group">
+        <label>date de naissance</label>
+        <div class="date">
+            <input type="date" name="birthdate" id="birthdate" class="input-control" required>
+        </div>
+        </div>
+
+        <div class="input-group">
+        <label>Pays</label>
+        <select name="country" class="input-control" required>
+            <option value="">Choisir</option>
+            <option value="France">France 🇫🇷</option>
+            <option value="Madagascar">Madagascar 🇲🇬</option>
+        </select>
+        </div>
+
+        <div class="input-group">
+        <label>Téléphone</label>
+        <input type="text" id="phone" class="input-control" placeholder="+261 / + 33">
+        <small id="errorPhone" class="errorPhone" style="color: red; display: none;">Format de téléphone incorrect.</small>
+        </div>
+
+        <button type="submit" class="btn-1">Creer un compte</button>
+        <button type="reset" class="btn-2">Annuler</button>
+
+        <div class="divider">OR</div>
+        
+        <div class="social-login">
+            <div class="social-btn">G</div>
+            <div class="social-btn">F</div>
+            <div class="social-btn">X</div>
+        </div>
+    </form>
+</body>
+</html>
